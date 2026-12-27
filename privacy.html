@@ -21,7 +21,8 @@
     <div class="article-title">
       <p class="kicker">PawParcel for iPhone</p>
       <h1>Privacy policy</h1>
-      <p class="deck">Last updated <time datetime="2026-12-27">December 27, 2026</time></p>
+      <p class="deck">Your game save stays on your iPhone. Apple handles purchases and, when enabled, syncs your coin wallet through iCloud.</p>
+      <p class="fine">Last updated <time datetime="2026-12-27">December 27, 2026</time></p>
     </div>
     <div class="reader">
       <nav class="contents" aria-label="On this page">
@@ -30,41 +31,47 @@
         <a href="#wallet">iCloud wallet</a>
         <a href="#choices">Your choices</a>
         <a href="#support">Support &amp; site</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact">Privacy requests</a>
       </nav>
       <article>
         <section id="game">
           <h2>Playing on your iPhone</h2>
-          <p>PawParcel works without a game account. The game has no advertising, advertising identifiers, third-party analytics or cross-app tracking. We do not sell your information or share it for targeted advertising.</p>
-          <p>Your iPhone stores game progress, unfinished puzzles, delivery results, rewards, station upgrades, crew, selected appearances and preferences. These help you pick up where you left off. Your device backup may include app data, depending on your settings.</p>
+          <p>We’re the team behind PawParcel. You can play without creating a game account. We don’t collect personal information from you through the game. We use Apple’s aggregate reports to see downloads and sales. We don’t sell your information, run ads, use advertising identifiers or third-party analytics, or track you across apps and websites.</p>
+          <p>To resume play, your iPhone saves your progress, unfinished puzzles, delivery results, rewards, station upgrades, crew, selected styles and preferences. The game keeps local recovery copies. Your device backup may also include app data, depending on your settings.</p>
+          <p>The game uses Apple services for purchases and wallet sync. It has no third-party tools that receive your game or purchase records. Links to help pages open in your browser without attaching a saved game, wallet or receipt. <a href="#support">Emailing us or visiting this website</a> is separate from playing.</p>
         </section>
         <section id="apple">
           <h2>Purchases through Apple</h2>
-          <p>Apple processes purchases and refunds. PawParcel uses Apple’s StoreKit on your device to check signed transactions, deliver items, recognize prior purchases and apply refunds. We do not receive your payment card details or Apple Account password.</p>
-          <p>The game keeps local purchase records including product and transaction identifiers, dates and revocation status. It also uses a one-way digest of the app transaction identifier to distinguish installations associated with different purchases of the app. These records help keep verified purchases available offline.</p>
+          <p>Apple processes payments and refunds. PawParcel uses Apple’s StoreKit on your iPhone to verify purchases, deliver items, restore permanent purchases and apply refunds. We don’t receive your card details or Apple Account password.</p>
+          <p>The game stores product and transaction identifiers, purchase and signing dates, approval reminders and revocation status on your device. It uses a one-way hash of Apple’s app transaction identifier to keep records from different app purchases separate. A random key in the iPhone Keychain helps check local wallet files for changes.</p>
+          <p>Apple keeps its own purchase records. For Apple’s handling of App Store and iCloud data, including how to manage your information, see the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
         </section>
         <section id="wallet">
           <h2>Your private iCloud wallet</h2>
-          <p>When iCloud is available, PawParcel uses Apple’s CloudKit to sync your coin wallet, including coins earned through play. This happens even if you have never bought a pack. It lets the game recognize confirmed rewards, avoid duplicate credits and calculate your remaining balance across devices.</p>
-          <p>The wallet contains a random wallet identifier, reward keys and amounts, product and transaction identifiers, quantities, signing times, refund status and amounts, cosmetic item identifiers and costs, exchange identifiers and a record version. A reward key may identify a completed order. Unconfirmed changes are also saved locally.</p>
-          <p>For coin purchases, the game sends the random wallet identifier to Apple with the order to match delivery to the right wallet. This data is stored in your private iCloud database. We do not run a separate wallet server, and our support team cannot look up the contents of your private database.</p>
-          <p>Coin packs require iCloud. You can play and earn coins without it. Wallet sync does not transfer your entire game save. Apple’s handling of App Store and iCloud information is described in the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+          <p>When iCloud is available to PawParcel, Apple’s CloudKit syncs a wallet in your private iCloud database. This includes coins earned through play, even if you never buy a pack. The game uses the record to reconcile your balance and exchanges across devices and avoid duplicate rewards. Unconfirmed changes stay on your iPhone until they can sync.</p>
+          <p>The wallet stores a random wallet identifier, reward keys and amounts, product and transaction identifiers, quantities, signing times, refunds and revocations. It also records the styles you exchanged coins for, their costs, exchange identifiers, reversals and record versions. Reward keys can show which orders you completed.</p>
+          <p>When you buy coins, PawParcel includes the random wallet identifier in the purchase request to Apple. Apple returns it with the transaction so the game can credit the right wallet. We don’t run a separate wallet server. Our support team cannot look up the contents of your private iCloud database.</p>
+          <p>Wallet sync does not move your level progress to another device. See <a href="purchases.html#move">the transfer checklist</a> before changing phones.</p>
         </section>
         <section id="choices">
-          <h2>Access, storage and deletion</h2>
-          <p>You can check your balance in the game and use the wallet export in its settings to save a copy of the local record. Connect first for the latest confirmed data. Keep this file private. It may contain transaction identifiers and cannot be imported as a saved game.</p>
-          <p>Local progress remains on your iPhone until you remove it. Deleting the app removes its local app data. It does not cancel purchases or delete records held by Apple or data in iCloud and device backups. You can manage iCloud access, app data and backups in iPhone Settings. See <a href="https://support.apple.com/108922">Apple’s iCloud storage guide</a>.</p>
-          <p class="tip"><strong>Before deleting anything,</strong> let pending changes finish. Removing the private wallet can permanently erase confirmed coins and exchanges. Removing local data can lose unsynced changes and game progress.</p>
+          <h2>View, export or remove your data</h2>
+          <p><strong>View or export.</strong> At the station, open <strong>Settings</strong> and tap <strong>Restore Purchases</strong> to open <strong>Restore &amp; wallet</strong>. Under <strong>Coin balance</strong>, tap <strong>Refresh</strong> while online. To save a copy, tap <strong>Export wallet</strong>, confirm and choose a location.</p>
+          <p>The JSON file can contain transaction IDs and pending changes. Offline data may be out of date. Keep the file private. If you select a cloud folder, its provider stores that copy. The game can’t import the file to recover a save.</p>
+          <p><strong>Stop syncing.</strong> In iPhone Settings, tap your name, then <strong>iCloud</strong>. Tap <strong>See All</strong> next to <strong>Saved to iCloud</strong> and turn off PawParcel if listed. You can still play and earn coins. Without iCloud, wallet updates cannot sync and you cannot buy coin packs. A previously linked wallet can pause if its account is unavailable or changes. See <a href="purchases.html#coins">how to check your wallet</a>.</p>
+          <p><strong>Storage and deletion.</strong> Local progress and wallet files stay in the app’s storage until replaced or deleted. Deleting the app removes those files from this iPhone. It doesn’t cancel purchases, erase Apple’s records or remove separate copies in iCloud, backups or exported files. Delete exports where you saved them.</p>
+          <p>PawParcel keeps confirmed wallet history in your private iCloud database to reconcile future exchanges. The game sets no expiry date for that history. You can manage stored app data and backups in iPhone Settings under iCloud. See <a href="https://support.apple.com/108922">Apple’s iCloud storage guide</a>.</p>
+          <p class="tip"><strong>Before deleting anything,</strong> let pending changes finish. Deleting the private wallet can permanently erase confirmed coins and exchanges. Deleting local files can lose game progress and changes that haven’t synced.</p>
         </section>
         <section id="support">
           <h2>Support email and this site</h2>
-          <p>If you email us, we receive the address, message and any attachments you choose to send. Our email provider, 163 Mail, processes the correspondence. We use it to answer your request and resolve issues. We retain support correspondence only as long as needed for that purpose or to meet legal obligations.</p>
-          <p>Do not send credentials, receipts, payment details or wallet files. If a child needs assistance, a parent or guardian should contact us.</p>
-          <p>These pages use no analytics scripts, advertising or tracking cookies. GitHub Pages hosts them and logs visitors’ IP addresses for security. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+          <p><strong>If you email us,</strong> we receive your email address, message and any attachments you choose to send. Our email provider, 163 Mail, processes that correspondence. We use it to answer your request and resolve issues. We keep it only as long as needed for that purpose or to meet legal obligations.</p>
+          <p>We never ask for Apple Account logins, passwords, verification codes, payment details, receipts, transaction IDs or wallet files. Please leave them out of messages and screenshots. A parent or guardian should contact us if a child needs help.</p>
+          <p><strong>If you visit this site,</strong> GitHub Pages serves these pages. Its data collection notice describes security logging of visitors’ IP addresses. Our pages use no analytics scripts, advertising or tracking cookies. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
         </section>
         <section id="contact">
-          <h2>Privacy questions</h2>
-          <p>Email the PawParcel team at <a class="mail" href="mailto:kelvenbit@163.com">kelvenbit@163.com</a> to ask about this policy or request access, correction or deletion of information you have sent us. We will update the date above when this policy changes.</p>
+          <h2>Privacy questions and requests</h2>
+          <p>Email the PawParcel team at <a class="mail" href="mailto:kelvenbit@163.com">kelvenbit@163.com</a> to ask about this policy or request a copy, correction or deletion of information you sent us. You can ask us to stop handling a support request or withdraw consent where it applies. We can’t erase your device, private iCloud wallet or Apple’s purchase records for you.</p>
+          <p>We’ll update the date above when this policy changes.</p>
         </section>
       </article>
     </div>
